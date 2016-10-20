@@ -2,41 +2,20 @@
 
 Welcome to the Lerp2API Wiki!
 
-## Console commands ##
+If you are new on this, you should see the Compilation & Integration in your project page.
 
-There is available some commands for the new console I'm working in:
+If not, maybe you will be interested on some information like:
 
-### Help command ###
+* Compiling & Integrating into your Project
 
-/help - Show all the commands
+* Console Commands
 
-/help \<command\> - See the commands forms for the selected command.
+* Folder Distribution
 
-### Debug command ###
+* Formatting Codes
 
-/debug - Enables or disables debug messages in the chat (shortcut: Ctrl + D)
+* Serializing Extensions & Examples
 
-### Teleport command ###
+Thanks for see Lerp2API Wiki and project.
 
-Alises: /tp
-
-/teleport \<x\> \<z\> - Set the position in a 2D way.
-
-/teleport \<x\> \<y\> \<z\> - Set the position in a 3D way.
-
-/teleport \<x\> \<z\> \<yaw\> \<pitch\> - Set the position in a 2D way, also the orientation of your Mouse Look script.
-
-/teleport \<x\> \<y\> \<z\> \<yaw\> \<pitch\> - Set the position in a 3D way, also the orientation of your Mouse Look script.
-
-### Future commands ###
-
-/clear - Clear the console.
-
-Aliases: /cls
-
-
-TBA. :)
-
-## Formatting codes ##
-
-Writing this.
+Best regards from Lerp2Dev Team.
