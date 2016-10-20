@@ -10,7 +10,7 @@ There is available some commands for the new console I'm working in:
 
 /help - Show all the commands
 
-/help <command> - See the commands forms for the selected command.
+/help \<command\> - See the commands forms for the selected command.
 
 ### Debug command ###
 
@@ -20,13 +20,13 @@ There is available some commands for the new console I'm working in:
 
 Alises: /tp
 
-/teleport <x> <z> - Set the position in a 2D way.
+/teleport \<x\> \<z\> - Set the position in a 2D way.
 
-/teleport <x> <y> <z> - Set the position in a 3D way.
+/teleport \<x\> \<y\> \<z\> - Set the position in a 3D way.
 
-/teleport <x> <z> <yaw> <pitch> - Set the position in a 2D way, also the orientation of your Mouse Look script.
+/teleport \<x\> \<z\> \<yaw\> \<pitch\> - Set the position in a 2D way, also the orientation of your Mouse Look script.
 
-/teleport <x> <y> <z> <yaw> <pitch> - Set the position in a 3D way, also the orientation of your Mouse Look script.
+/teleport \<x\> \<y\> \<z\> \<yaw\> \<pitch\> - Set the position in a 3D way, also the orientation of your Mouse Look script.
 
 ### Future commands ###
 
