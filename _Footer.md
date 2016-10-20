@@ -1,0 +1,1 @@
+© Ikillnukes 2016 - [Go to main page](https://github.com/Lerp2Dev/Lerp2API)
