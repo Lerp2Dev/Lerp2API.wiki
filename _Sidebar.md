@@ -4,9 +4,9 @@ There in the Wiki you can see the main examples and information from it.
 
 ## Pages ##
 
-### Initial Guides ###
+**[Home](https://github.com/Lerp2Dev/Lerp2API/wiki)**
 
-[Home](https://github.com/Lerp2Dev/Lerp2API/wiki)
+### Initial Guides ###
 
 [Compiling & Integrating into your Project](https://github.com/Lerp2Dev/Lerp2API/wiki/Compiling-&-Integrating-into-your-Project)
 
