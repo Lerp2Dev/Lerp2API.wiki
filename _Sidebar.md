@@ -4,15 +4,17 @@ There in the Wiki you can see the main examples and information from it.
 
 ## Pages ##
 
+### Initial Guides ###
+
 Home
 
 Compiling & Integrating into your Project
 
-Content
+Folder Distribution
+
+### Project Content ###
 
 * Console Commands
-
-* Folder Distribution
 
 * Formatting Codes
 
