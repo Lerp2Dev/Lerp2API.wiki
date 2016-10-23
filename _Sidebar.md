@@ -6,16 +6,16 @@ There in the Wiki you can see the main examples and information from it.
 
 ### Initial Guides ###
 
-Home
+[Home](https://github.com/Lerp2Dev/Lerp2API/wiki)
 
-Compiling & Integrating into your Project
+[Compiling & Integrating into your Project](https://github.com/Lerp2Dev/Lerp2API/wiki/Compiling-&-Integrating-into-your-Project)
 
-Folder Distribution
+[Folder Distribution](https://github.com/Lerp2Dev/Lerp2API/wiki/Folder-Distribution)
 
 ### Project Content ###
 
-* Console Commands
+[Console Commands](https://github.com/Lerp2Dev/Lerp2API/wiki/Console-Commands)
 
-* Formatting Codes
+[Formatting Codes](https://github.com/Lerp2Dev/Lerp2API/wiki/Formatting-Codes)
 
-* Serializing Extensions & Examples
+[Serializing Extensions & Examples](https://github.com/Lerp2Dev/Lerp2API/wiki/Serializing-Extensions-&-Examples)
