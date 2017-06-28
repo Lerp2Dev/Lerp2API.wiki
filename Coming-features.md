@@ -88,11 +88,7 @@ In this document, we will explain all the possible updates and features that we 
 # Unknown near coming features #
 #### Features that will be added to the API as a nice surprise.
 
-- Maybe, I will work in some information for the XML and maybe in a documentation page, the manual will come later.
-
 - Multiple key handlings for Lerped Key Action Utility.
-
-- Better support for command modding (new method finder system w/ reflection)
 
 #### A little improvements to the console system:
 
@@ -103,3 +99,4 @@ In this document, we will explain all the possible updates and features that we 
 - Escape formatting codes with \&...
 - Remove unnecesary stackstrace if desired (Reduced stacktrace option)
 - Moar commands for the Console.
+- Better support for command modding (new method finder system w/ reflection)
