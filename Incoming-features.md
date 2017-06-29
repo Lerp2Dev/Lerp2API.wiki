@@ -85,7 +85,7 @@ In this document, we will explain all the possible updates and features that we 
 - Login utility (another dll).
 - Minigame utility (another dll)
 
-# Unknown near coming features #
+# Unknown near incoming features #
 #### Features that will be added to the API as a nice surprise.
 
 - Multiple key handlings for Lerped Key Action Utility.
