@@ -5,10 +5,10 @@ In this document, we will explain all the possible updates and features that we 
 
 - Auto-setup (Tags, layers and axis required put in one click).
 - Standard Assets importer, we can forget about adding Standard Assets in our asset.
-- Small app with setup for the documentation. ##✓
+- Small app with setup for the documentation. **✓**
 - Small button in the editor attached to the Inspector GUI of every Monobehaviour from the API.
 - Small manual for the GUI of the Editor.
-- Some corrections for the actual warnings. ##✓
+- Some corrections for the actual warnings. **✓**
 - Some fixes and improvements that are waiting from some time ago (FSW class optimized and a fix for a problem with the external project update proccess).
 
 ## 1.4-pre3
