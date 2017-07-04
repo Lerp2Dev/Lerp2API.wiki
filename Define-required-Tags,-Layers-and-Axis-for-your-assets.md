@@ -27,13 +27,13 @@ To introduce a value in this tool, we only have to call to LerpedInputs.AddAxis 
 
 As we show you below:
 
-![https://i.gyazo.com/e589395ae05e7193c76cb7cdefe26aab.png](Object in the scene that will contain the script)
+![Object in the scene that will contain the script](https://i.gyazo.com/e589395ae05e7193c76cb7cdefe26aab.png)
 
-![https://i.gyazo.com/efa6ea990a25cb92ec564c1572502ba5.png](Script created)
+![Script created](https://i.gyazo.com/efa6ea990a25cb92ec564c1572502ba5.png)
 
-![https://i.gyazo.com/3d43ed6eb0b62a6d590e77cccbfc6a2b.png](Object with the script attached)
+![Object with the script attached](https://i.gyazo.com/3d43ed6eb0b62a6d590e77cccbfc6a2b.png)
 
-![https://i.gyazo.com/89e0443d65f1c0502859993de31eb017.png](Script with code)
+![Script with code](https://i.gyazo.com/89e0443d65f1c0502859993de31eb017.png)
 
 ## To load everything:
 
