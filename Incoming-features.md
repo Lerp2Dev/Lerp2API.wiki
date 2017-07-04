@@ -10,6 +10,7 @@ In this document, we will explain all the possible updates and features that we 
 - Small manual for the GUI of the Editor.
 - Some corrections for the actual warnings. **✓**
 - Some fixes and improvements that are waiting from some time ago (FSW class optimized (NOT YET) and a fix for a problem with the external project update proccess **✓**).
+- Small setup with InnoSetup for the API.
 
 ## 1.4-pre3
 
