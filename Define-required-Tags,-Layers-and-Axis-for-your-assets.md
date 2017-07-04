@@ -1,6 +1,6 @@
 With this system you can save and load tags, layers, axis and buttons in a quick and easy way.
 
-Which is the difference between an axis and a button?
+#### Which is the difference between an axis and a button?
 
 A button only has a KeyCode to be controlled. A axis is a little bit more complex, adding sensibility, an inverse button and the possibility of invert its movement.
 
