@@ -8,10 +8,7 @@ A button only has a KeyCode to be controlled. A axis is a little bit more comple
 
 ### Tags & Layers:
 
-Create files dedicated to the Layers & Tags. In the place you want. Later, the API will search for them.
-
-The name in every case, for the Layers is: RequiredLayers.txt (If you order them, you will obtain an "orderer" result, there is still no way to control the order between files)
-						for the Tags is:   RequiredTags.txt
+Now, the API has a clever system to manage them. When you declare it they are automatically saved (when a recompile happens). So, you don't have to worry about them.
 
 ### Axis & Buttons:
 
