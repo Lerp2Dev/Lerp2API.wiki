@@ -4,16 +4,16 @@ Which is the difference between an axis and a button?
 
 A button only has a KeyCode to be controlled. A axis is a little bit more complex, adding sensibility, an inverse button and the possibility of invert its movement.
 
-##To save everything:
+## To save everything:
 
-###Tags & Layers:
+### Tags & Layers:
 
 Create files dedicated to the Layers & Tags. In the place you want. Later, the API will search for them.
 
 The name in every case, for the Layers is: RequiredLayers.txt (If you order them, you will obtain an "orderer" result, there is still no way to control the order between files)
 						for the Tags is:   RequiredTags.txt
 
-###Axis & Buttons:
+### Axis & Buttons:
 
 To save them is a little bit different, because by default, the Input Manager of can't be edited in runtime.
 
@@ -35,7 +35,7 @@ As we show you below:
 
 ![https://i.gyazo.com/89e0443d65f1c0502859993de31eb017.png](Script with code)
 
-##To load everything:
+## To load everything:
 
 As we have said before, this is easy, the only thing that you have to create are files with the Tags & Layers (as much as you need or want) or code for the Axis & Buttons. The API will do the rest, searching for them, getting its Tags & Layers and putting them in the Editor of Unity.
 
