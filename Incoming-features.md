@@ -3,13 +3,13 @@ In this document, we will explain all the possible updates and features that we 
 ## 1.4-pre2
 #### (this version will be released to the Asset Store)
 
-- Auto-setup (Tags, layers and axis required put in one click).
+- Auto-setup (Tags, layers and axis required put in one click). **✓** (TEST)
 - Standard Assets importer, we can forget about adding Standard Assets in our asset.
 - Small app with setup for the documentation. **✓**
 - Small button in the editor attached to the Inspector GUI of every Monobehaviour from the API.
 - Small manual for the GUI of the Editor.
 - Some corrections for the actual warnings. **✓**
-- Some fixes and improvements that are waiting from some time ago (FSW class optimized and a fix for a problem with the external project update proccess).
+- Some fixes and improvements that are waiting from some time ago (FSW class optimized (NOT YET) and a fix for a problem with the external project update proccess **✓**).
 
 ## 1.4-pre3
 
@@ -26,7 +26,7 @@ In this document, we will explain all the possible updates and features that we 
 ## 1.4-pre5
 
 - Finish the warnings of the API
-- Check all the inserted scripts (CharacterUtils for example)
+- Check all the inserted scripts (CharacterUtils **✓** for example)
 - Add the free assets that wasn't added (for example the Unity Decompiler or the Wiki on the GUI)
 - In the Wiki on the GUI feature, we will add a part where we will show what repositories we have added. To add them for the API if you want to update it.
 
