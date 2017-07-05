@@ -22,7 +22,7 @@ In this document, we will explain all the possible updates and features that we 
 
 - Some corrections for the actual warnings
 - Do a security backup for the API before it's recompiled
-- Select where to compile the project with emergency_case.bat specifying the path or selecting one of the established in the txt
+- Select where to compile the project with emergency_case.bat specifying the path or selecting one of the established in the txt **✓**
 
 ## 1.4-pre5
 
