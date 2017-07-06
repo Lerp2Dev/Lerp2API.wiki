@@ -46,6 +46,8 @@ Now, the API has a clever system to manage them. When you declare it they are au
 
 As we have said before, this is easy, the only thing that you have to create Tags & Layers in the Editor (as much as you need or want). The API will do the rest, saving automatically in a JSON, and later loading them after every play.
 
-**Important fact:** The maximum number of Layers that Unity let you create is 24. You should not abuse of them.
+And thats all...
 
-**More suggestions:** We suggest to use this once we will export our Project as a new package for the Asset Store (at least, Tags & Layers), to assure that the next user will use this won't have problems.
+Best regards.
+
+Lerp2Dev Team~~
