@@ -4,37 +4,47 @@ With this system you can save and load tags, layers, axis and buttons in a quick
 
 A button only has a KeyCode to be controlled. A axis is a little bit more complex, adding sensibility, an inverse button and the possibility of invert its movement.
 
-## To save everything:
+### Axis & Buttons:
+
+We don't need to use the default Input Manager anymore, is enough by using the Custom Input manager. But first we need to take some first steps.
+
+We can skip this steps, but I will explain this from scratch.
+
+We need to set Serialization Mode to Force Text:
+
+![The place were we change Serialization Mode](https://i.gyazo.com/fba9a61919708692ac0cbca9b7c21083.png)
+
+##### This step is automatically done by the script, but you can still do it manually.
+
+![Changing the mode](https://i.gyazo.com/309e63936ad7e144897ac4f9fbc3c971.png)
+
+![Converting the old Input from Unity (backup)](https://i.gyazo.com/2d8a7b4c7a0ff805503d9d7a6c87a35b.png)
+
+![Selecting the right file](https://i.gyazo.com/72a54ec066435ed765ba1f971ded8f7e.png)
+
+![Setting the backup file](https://i.gyazo.com/63dead89f57ad112e9afd56933d2974d.png)
+
+If everything goes right, you will see this:
+
+![Alert](https://i.gyazo.com/547613097c8319fc98b6934626c053ea.png)
+
+Now, we have to add the new Input Manager:
+
+![Creating the new Input](https://i.gyazo.com/f89ed313a84d33643383b89ed4a4e2d1.png)
+
+Once clicked it will create a new GameObject, and you can fill it as show below:
+
+![](https://i.gyazo.com/38cffaa3ce49310bae3a741fe484bd3c.png)
 
 ### Tags & Layers:
 
+## To save:
+
 Now, the API has a clever system to manage them. When you declare it they are automatically saved (when a recompile happens). So, you don't have to worry about them.
 
-### Axis & Buttons:
+## To load:
 
-To save them is a little bit different, because by default, the Input Manager of can't be edited in runtime.
-
-By this reason, the thing we have to do is use the Custom Input Manager that is inside of your API (there we have the manual: https://github.com/daemon3000/InputManager/wiki).
-
-Is easy to use, but it doesn't have the same way to operate of the Tags & Layers, because the data from Axis & Buttons is a little bit more complex and can't be stored a simple text, it is serialized as JSON.
-
-To introduce a value in this tool, we only have to call to LerpedInputs.AddAxis (if we want to add an axis) or to LerpedInputs.AddButton (if we want to add a button). Then, we need to pass a new instance of type AxisData or ButtonData, respectively. This basically, will contain data/info from the Axis/Button. The rest will be done by the API, for example, the loading and saving of files.
-
-**Suggestions:** Use those methods in a continous and organized way in the desired scripts of your Asset, the only fact that you have to pay attention, is that to load and save this information you have to use the methods Awake/OnEnable or Start from your MonoBehaviour. 
-
-As we show you below:
-
-![Object in the scene that will contain the script](https://i.gyazo.com/e589395ae05e7193c76cb7cdefe26aab.png)
-
-![Script created](https://i.gyazo.com/efa6ea990a25cb92ec564c1572502ba5.png)
-
-![Object with the script attached](https://i.gyazo.com/3d43ed6eb0b62a6d590e77cccbfc6a2b.png)
-
-![Script with code](https://i.gyazo.com/89e0443d65f1c0502859993de31eb017.png)
-
-## To load everything:
-
-As we have said before, this is easy, the only thing that you have to create are files with the Tags & Layers (as much as you need or want) or code for the Axis & Buttons. The API will do the rest, searching for them, getting its Tags & Layers and putting them in the Editor of Unity.
+As we have said before, this is easy, the only thing that you have to create Tags & Layers in the Editor (as much as you need or want). The API will do the rest, saving automatically in a JSON, and later loading them after every play.
 
 **Important fact:** The maximum number of Layers that Unity let you create is 24. You should not abuse of them.
 
