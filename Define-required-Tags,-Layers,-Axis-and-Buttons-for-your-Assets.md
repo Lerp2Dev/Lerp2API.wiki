@@ -35,6 +35,8 @@ Once clicked it will create a new GameObject, and you can fill it as show below:
 
 ![](https://i.gyazo.com/38cffaa3ce49310bae3a741fe484bd3c.png)
 
+**Remember:** To use this, you should rename all your uses of UnityEngine.Input to TeamUtility.IO.InputManager.
+
 ### Tags & Layers:
 
 ## To save:
