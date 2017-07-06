@@ -13,7 +13,6 @@ We can skip this steps, but I will explain this from scratch.
 We need to set Serialization Mode to Force Text:
 
 ![The place were we change Serialization Mode](https://i.gyazo.com/fba9a61919708692ac0cbca9b7c21083.png)
-
 ##### This step is automatically done by the script, but you can still do it manually.
 
 ![Changing the mode](https://i.gyazo.com/309e63936ad7e144897ac4f9fbc3c971.png)
